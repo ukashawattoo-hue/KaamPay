@@ -1,0 +1,6 @@
+{
+  "name": "KaamPay",
+  "description": "Local jobs and services marketplace connecting employers and workers in Lahore, Pakistan with direct quotations, multi-worker hiring, in-app chat, and direct payments.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
